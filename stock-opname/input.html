@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Input Stock Opname ABBQ</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NOTIFIKASI -->
+    <div
+        id="notif"
+        class="notif">
+    </div>
+
+    <div class="container">
+
+        <h2 id="judulHalaman">
+
+            LOADING...
+
+        </h2>
+
+        <input type="text" id="searchItem" placeholder="🔍 Cari item atau kode..." oninput="filterTable()" style="width:100%;padding:12px;margin:15px 0;font-size:16px;border:2px solid #f1c40f;border-radius:8px;">
+
+        <table class="table-stock">
+
+            <thead>
+
+                <tr>
+
+                    <th>No</th>
+
+                    <th>Kode</th>
+
+                    <th>Item</th>
+
+                    <th>Konv</th>
+
+                    <th>UOM</th>
+
+                    <th>PCS/Gr</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tableBody">
+
+            </tbody>
+
+        </table>
+
+        <br>
+
+        <button onclick="simpanData()">
+
+            SIMPAN
+
+        </button>
+
+        <br><br>
+
+        <button onclick="resetData()">
+
+            RESET
+
+        </button>
+
+        <br><br>
+
+        <button onclick="exportExcel()">
+
+            EXPORT EXCEL
+
+        </button>
+
+        <br><br>
+
+        <button
+            onclick="window.location.href='history.html'">
+
+            RIWAYAT
+
+        </button>
+
+        <br><br>
+
+        <button
+            onclick="window.location.href='index.html'">
+
+            MENU UTAMA
+
+        </button>
+
+    </div>
+
+    <div class="watermark">
+
+        © 2026 Fdl
+
+    </div>
+
+    <!-- XLSX -->
+    <script src="libraries/xlsx.full.min.js"></script>
+
+    <!-- EXPORT -->
+    <script src="export.js"></script>
+
+    <!-- INPUT -->
+    <script src="input.js"></script>
+
+</body>
+
+</html>

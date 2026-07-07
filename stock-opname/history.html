@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Riwayat Stock Opname</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<a href="../index.html" style="position:fixed;top:14px;left:14px;z-index:999;background:rgba(0,0,0,.35);color:#fff;text-decoration:none;font-size:13px;font-weight:600;padding:7px 12px;border-radius:20px;">← Menu Utama</a>
+
+<div class="container">
+
+    <h2>RIWAYAT STOCK OPNAME</h2>
+
+    <div class="filter-box">
+
+        <label>Dari Tanggal</label>
+
+        <input
+            type="date"
+            id="startDate">
+
+        <label>Sampai Tanggal</label>
+
+        <input
+            type="date"
+            id="endDate">
+
+        <button onclick="filterHistory()">
+            FILTER
+        </button>
+
+        <button onclick="resetFilter()">
+            RESET
+        </button>
+
+    </div>
+
+    <br>
+
+    <div id="historyList">
+
+        <div class="empty-history">
+
+            <div class="empty-icon">
+                📋
+            </div>
+
+            <h3>
+                Belum ada data ditampilkan
+            </h3>
+
+            <p>
+                Pilih tanggal terlebih dahulu,
+                kemudian tekan tombol FILTER.
+            </p>
+
+        </div>
+
+    </div>
+
+    <br>
+
+    <button onclick="window.location.href='index.html'">
+
+        KEMBALI KE MENU UTAMA
+
+    </button>
+
+</div>
+
+<div class="watermark">
+    © 2026 Fdl
+</div>
+
+<script src="history.js"></script>
+
+</body>
+
+</html>
